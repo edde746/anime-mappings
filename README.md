@@ -31,18 +31,26 @@ Every value in the file comes from those three projects, unchanged. Credit them,
 - manami's anime-offline-database, https://github.com/manami-project/anime-offline-database, by manami and its
   contributors.
 
-Fribb's and Anime-Lists' projects publish no licence. Report mapping errors to them, not here.
+Anime-Lists' project publishes no licence. Mapping corrections go to Anime-Lists' project, where Fribb sends them too,
+not here.
+
+The `fribb` table contains information from Fribb's [anime-lists](https://github.com/Fribb/anime-lists), which is made
+available under the [Open Database License (ODbL) v1.0](https://opendatacommons.org/licenses/odbl/1-0/). The `fribb`
+table, a derivative database of it, is likewise made available under the ODbL v1.0. The complete adapted table is
+included in `anime-mappings.bin.gz`. Public use and redistribution are subject to the ODbL's notice, share-alike and
+access requirements.
 
 The `manami` table contains information from manami's
 [anime-offline-database](https://github.com/manami-project/anime-offline-database), which is made available under
 the [Open Database License (ODbL) v1.0](https://opendatacommons.org/licenses/odbl/1-0/); its contents are under the
 [Database Contents License (DbCL) v1.0](https://opendatacommons.org/licenses/dbcl/1-0/). The `manami` table, a
-derivative database of it, is likewise made available under the ODbL v1.0: whoever uses or redistributes it must
-keep this notice and share adapted versions of it under the ODbL. Report title errors to manami's project.
+derivative database of it, is likewise made available under the ODbL v1.0. The complete adapted table is
+included in `anime-mappings.bin.gz`. Public use and redistribution are subject to the ODbL's notice, share-alike and
+access requirements. Report title errors to manami's project.
 
-Each release's notes name the exact commit of each upstream repository and the manami release it was built from
+New releases name their source revisions in their notes: the commit of each upstream repository and the manami release
 (`Fribb/anime-lists@<sha>`, `Anime-Lists/anime-lists@<sha>`, `manami-project/anime-offline-database release
-<tag>`), with links to the files, and repeat the ODbL notice.
+<tag>`), with links to the files. The notes also carry the applicable database notices.
 
 The code in this repository (the builder, the workflow) is under the [MIT licence](LICENSE); the licence covers the
 code, not the data.
@@ -118,6 +126,8 @@ isn't kept), without `anime-planet_id`, which the dataset leaves out.
 | `tvdb_id` | int | `tvdb_id`, a TheTVDB series |
 | `season.tvdb`, `season.tmdb` | int | the season of `tvdb_id`, `themoviedb_id.tv` |
 | `episode_offset.tvdb`, `episode_offset.tmdb` | int | episodes of that season before this entry's first |
+
+The table is under the ODbL v1.0 (see [The data](#the-data-is-fribbs-anime-lists-and-manamis)).
 
 ### `anime_lists`
 

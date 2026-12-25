@@ -117,6 +117,10 @@ jobs:
             echo
             echo "The data is Fribb's, Anime-Lists' and manami's; see the README."
             echo
+            echo "The \`fribb\` table is derived from Fribb's anime-lists (https://github.com/$FRIBB_REPO), which is made"
+            echo "available under the Open Database License (ODbL) v1.0,"
+            echo "https://opendatacommons.org/licenses/odbl/1-0/. The table is made available under the ODbL v1.0."
+            echo
             echo "The \`manami\` table is derived from manami's anime-offline-database"
             echo "(https://github.com/$MANAMI_REPO), which is made available under the Open Database License"
             echo "(ODbL) v1.0, https://opendatacommons.org/licenses/odbl/1-0/; its contents under the Database Contents"
